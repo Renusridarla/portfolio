@@ -1,12 +1,12 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Award, ShieldCheck, ExternalLink, Sparkles, CheckCircle2 } from 'lucide-react';
+import { ShieldCheck, Sparkles, CheckCircle2 } from 'lucide-react';
 import { CERTIFICATIONS } from '../data/portfolioData';
 
 export const Certifications: React.FC = () => {
   return (
     <section id="certifications" className="py-20 px-4 sm:px-6 lg:px-8 relative z-10">
-      <div className="max-w-5xl mx-auto space-y-10">
+      <div className="max-w-6xl mx-auto space-y-10">
         {/* Section Header */}
         <div className="text-center space-y-3">
           <motion.div
@@ -34,7 +34,7 @@ export const Certifications: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {CERTIFICATIONS.map((cert, index) => (
             <motion.div
-              key={cert.title}
+              key={`${cert.issuer}-${cert.title}`}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -52,12 +52,12 @@ export const Certifications: React.FC = () => {
                 </div>
 
                 <div>
-                  <h3 className="text-lg font-bold text-white leading-snug">
-                    {cert.title}
-                  </h3>
-                  <p className="text-xs font-mono font-semibold text-purple-400 mt-1">
+                  <p className="text-xs font-mono font-semibold text-purple-400 uppercase tracking-wider">
                     {cert.issuer}
                   </p>
+                  <h3 className="text-base sm:text-lg font-bold text-white leading-snug mt-1">
+                    {cert.title}
+                  </h3>
                 </div>
 
                 {cert.description && (

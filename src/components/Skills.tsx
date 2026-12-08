@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Code2, Layout, Database, Wrench, Cpu, Sparkles, CheckCircle2 } from 'lucide-react';
+import { Code2, Layout, Database, Wrench, Cpu, Brain, Sparkles, CheckCircle2 } from 'lucide-react';
 import { SKILL_CATEGORIES } from '../data/portfolioData';
 
 export const Skills: React.FC = () => {
@@ -12,6 +12,8 @@ export const Skills: React.FC = () => {
         return <Layout className="w-5 h-5 text-violet-400" />;
       case 'Database':
         return <Database className="w-5 h-5 text-indigo-400" />;
+      case 'Brain':
+        return <Brain className="w-5 h-5 text-pink-400" />;
       case 'Wrench':
         return <Wrench className="w-5 h-5 text-purple-300" />;
       case 'Cpu':
@@ -46,7 +48,7 @@ export const Skills: React.FC = () => {
             Skills & <span className="text-gradient-purple">Core Competencies</span>
           </motion.h2>
           <p className="text-slate-400 text-sm max-w-xl mx-auto">
-            Categorized overview of programming languages, frameworks, web technologies, engineering tools, and core computer science concepts.
+            Categorized overview of programming languages, full-stack frameworks, databases, AI/ML technologies, and CS fundamentals.
           </p>
         </div>
 
@@ -84,7 +86,7 @@ export const Skills: React.FC = () => {
                     whileHover={{ scale: 1.05, y: -2 }}
                     className="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-purple-950/40 border border-purple-500/20 hover:border-purple-400/50 hover:bg-purple-900/40 text-xs font-semibold text-slate-200 transition-all duration-200"
                   >
-                    <CheckCircle2 className="w-3.5 h-3.5 text-purple-400" />
+                    <CheckCircle2 className="w-3.5 h-3.5 text-purple-400 shrink-0" />
                     <span>{skill.name}</span>
                   </motion.div>
                 ))}

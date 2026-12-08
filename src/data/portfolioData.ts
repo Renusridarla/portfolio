@@ -1,25 +1,54 @@
-import { Project, SkillCategory, Certification, CodingProfile } from '../types';
+import {
+  Project,
+  SkillCategory,
+  Certification,
+  CodingProfile,
+  ExperienceItem,
+  EducationItem,
+  StatItem,
+} from '../types';
 
 export const PERSONAL_INFO = {
   name: "DARLA RENUSRI",
-  headline: "Computer Science Undergraduate | Software Developer",
-  statusBadge: "Open to Software Engineering Opportunities",
-  shortIntro: "Computer Science undergraduate with strong programming and problem-solving skills, passionate about building efficient software solutions and real-world applications.",
+  headline: "Final-Year B.Tech (CSE) | Software Developer & Data Analyst",
+  statusBadge: "Seeking Analyst & Software Engineering Roles",
+  shortIntro:
+    "Final-year B.Tech (CSE) student with a strong foundation in Data Analytics, SQL, and Structured Problem-Solving. Experienced in cleaning, analyzing, and extracting insights from large datasets using Python, Excel, and relational databases, alongside building data-driven workflows and Agile software solutions.",
+  careerGoal:
+    "Seeking an Analyst role to apply analytical rigor, data interpretation, and technical execution to solve real-world business problems.",
   institution: "Vignan’s Institute of Information Technology, Visakhapatnam",
-  degree: "B.Tech – Computer Science and Engineering",
+  degree: "Bachelor of Technology (Computer Science & Engineering)",
   timeline: "2023–2027",
-  cgpa: "9.17/10",
-  email: "23l31a0548.viit.cse@gmail.com",
+  cgpa: "9.19/10",
+  email: "renusridarla@gmail.com",
   phone: "7569072550",
+  location: "Visakhapatnam, India",
   linkedin: "https://www.linkedin.com/in/renusri-darla-a2a1682a2/",
   github: "https://github.com/Renusridarla",
   interests: [
-    "Software Development",
+    "Data Analytics & SQL",
+    "AI & LLM Workflows",
     "Full-Stack Development",
-    "Data Structures & Algorithms",
-    "Problem Solving"
+    "Structured Problem-Solving"
   ]
 };
+
+export const EDUCATION: EducationItem[] = [
+  {
+    degree: "Bachelor of Technology (Computer Science & Engineering)",
+    institution: "Vignan’s Institute of Information Technology, Visakhapatnam",
+    timeline: "2023–2027",
+    scoreLabel: "CGPA",
+    scoreValue: "9.19/10"
+  },
+  {
+    degree: "Intermediate (MPC)",
+    institution: "Sri Chaitanya Junior College, Srikakulam",
+    timeline: "2021–2023",
+    scoreLabel: "Percentage",
+    scoreValue: "96.5%"
+  }
+];
 
 export const SKILL_CATEGORIES: SkillCategory[] = [
   {
@@ -27,160 +56,190 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     iconName: "Code2",
     skills: [
       { name: "Java" },
-      { name: "Python" }
+      { name: "Python" },
+      { name: "JavaScript" },
+      { name: "SQL" },
+      { name: "HTML5" },
+      { name: "CSS3" }
     ]
   },
   {
-    title: "Frontend",
+    title: "Frontend & Backend",
     iconName: "Layout",
     skills: [
-      { name: "HTML" },
-      { name: "CSS" },
-      { name: "JavaScript" },
-      { name: "React.js" }
-    ]
-  },
-  {
-    title: "Backend & Database",
-    iconName: "Database",
-    skills: [
+      { name: "React.js" },
       { name: "Node.js" },
       { name: "Express.js" },
-      { name: "MongoDB" }
+      { name: "REST APIs" },
+      { name: "Socket.io" }
     ]
   },
   {
-    title: "Tools",
+    title: "Database & Systems",
+    iconName: "Database",
+    skills: [
+      { name: "MongoDB" },
+      { name: "MySQL" },
+      { name: "RDBMS" }
+    ]
+  },
+  {
+    title: "AI & Machine Learning",
+    iconName: "Brain",
+    skills: [
+      { name: "Artificial Intelligence" },
+      { name: "LLM APIs (Gemini, OpenAI)" },
+      { name: "Prompt Engineering" },
+      { name: "Machine Learning" },
+      { name: "Deep Learning (Basics)" },
+      { name: "Excel" }
+    ]
+  },
+  {
+    title: "Tools & Methodologies",
     iconName: "Wrench",
     skills: [
       { name: "Git" },
       { name: "GitHub" },
-      { name: "VS Code" }
+      { name: "VS Code" },
+      { name: "Agile (Scrum)" }
     ]
   },
   {
-    title: "CS Fundamentals",
+    title: "Core Competencies",
     iconName: "Cpu",
     skills: [
       { name: "Data Structures & Algorithms" },
-      { name: "Database Management Systems" },
-      { name: "Operating Systems" },
-      { name: "Computer Networks" }
+      { name: "Object-Oriented Programming (OOP)" },
+      { name: "Computer Networks (CN)" }
     ]
   }
 ];
 
 export const PROJECTS: Project[] = [
   {
-    id: "career-fit-ai",
-    title: "CareerFit AI – Career Guidance Platform",
-    subtitle: "AI-Powered Skill Alignment & Career Recommendations",
-    description: "Developed an AI-powered career guidance platform that analyzes user skills, resume profile, and career goals to deliver personalized career recommendations and skill gap insights.",
-    features: [
-      "AI Skill Alignment",
-      "Career Match Analytics",
-      "Skill Gap Analysis",
-      "Interactive Dashboard",
-      "Personalized Recommendations"
+    id: "briefready",
+    title: "BriefReady",
+    subtitle: "AI Client Request to Project Brief Platform",
+    date: "Dec 2026",
+    description:
+      "Built an AI-powered platform that converts informal client requests into structured project briefs, deliverables checklists, and prioritized clarification questions.",
+    highlights: [
+      "Converts informal requests into structured briefs & deliverables checklists",
+      "Generates prioritized clarification questions automatically",
+      "Engineered automated LLM prompt workflows & full-stack deployment, reducing scoping time by 60%"
     ],
-    techStack: ["React.js", "Node.js", "Express.js", "AI/ML", "MongoDB"],
-    githubUrl: "https://github.com/Renusridarla/Career_fit_ai",
-    liveUrl: "https://career-fit-ai-chi.vercel.app/",
-    image: "/projects/career-fit-ai.jpg",
-    badge: "AI Platform"
+    techStack: ["React", "Node.js", "Express", "MongoDB", "LLM API (Gemini, OpenAI)", "Vercel", "Render"],
+    githubUrl: "https://github.com/Renusridarla/BriefReady",
+    liveUrl: "https://briefready-nu.vercel.app/",
+    image: "/projects/briefready.jpg",
+    badge: "AI Workflow"
   },
   {
     id: "team-collaboration-board",
     title: "Team Collaboration Board",
-    subtitle: "MERN Platform with Role-Based Access Control",
-    description: "Developed a MERN-based team collaboration platform with secure JWT authentication and role-based access control.",
-    features: [
-      "JWT Authentication",
-      "Role-Based Access Control",
-      "REST APIs",
-      "Project Management",
-      "Task Management",
-      "Interactive Dashboard",
-      "Task Assignment",
-      "Status Updates"
+    subtitle: "Real-Time Agile Task & Sprint Management",
+    date: "Aug 2026",
+    description:
+      "Developed a real-time Agile task and sprint management board using Socket.io for live board synchronization, instant status updates, and role-based workflows.",
+    highlights: [
+      "Real-time Socket.io live board sync & instant status updates",
+      "Role-based workflows for coordinated team execution",
+      "Implemented Kanban boards & sprint tracking modeled on Jira and Scrum practices"
     ],
-    techStack: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT"],
+    techStack: ["React", "Node.js", "Express", "MongoDB", "Socket.io", "Tailwind CSS"],
     githubUrl: "https://github.com/Renusridarla/team-collaboration-board",
     liveUrl: "https://team-collaboration-board-eight.vercel.app/",
     image: "/projects/team-collaboration.jpg",
-    badge: "Full-Stack MERN"
+    badge: "Real-Time MERN"
   },
   {
-    id: "traverge",
-    title: "Traverge – Smart Travel Planning Platform",
-    subtitle: "Full-Stack Travel Planning & Budget Management",
-    description: "Developed a full-stack travel planning platform using the MERN stack with budget estimation and trip planning features.",
-    features: [
-      "Trip Planning",
-      "Budget Estimation",
-      "Weather API Integration",
-      "REST APIs",
-      "MongoDB Data Management",
-      "Travel Itinerary Organization"
+    id: "intervuelive",
+    title: "IntervueLive",
+    subtitle: "Interactive AI Mock Interview Platform",
+    date: "Feb 2026",
+    description:
+      "Built an interactive AI mock interview platform that conducts real-time technical and behavioral interviews with automated LLM-based response evaluation.",
+    highlights: [
+      "Real-time technical & behavioral AI mock interviews",
+      "Automated LLM-based response evaluation",
+      "Designed dynamic question-generation flows and feedback scoring for interview readiness"
     ],
-    techStack: ["HTML", "CSS", "JavaScript", "React", "Node.js", "Express.js", "MongoDB"],
-    githubUrl: "https://github.com/Renusridarla/Traverge",
-    liveUrl: "https://traverge.vercel.app/",
-    image: "/projects/traverge.jpg",
-    badge: "Smart Travel App"
-  },
-  {
-    id: "pest-spread-prediction",
-    title: "Pest Spread Prediction",
-    subtitle: "Cellular Automata Agricultural Simulation",
-    description: "Developed a pest spread prediction application using Cellular Automata to simulate how pests spread across agricultural regions.",
-    features: [
-      "Cellular Automata Simulation",
-      "Pest Spread Visualization",
-      "Time-Based Spread Analysis",
-      "Agricultural Risk Visualization"
-    ],
-    techStack: ["Python", "Cellular Automata", "Data Visualization"],
-    githubUrl: "https://github.com/Renusridarla/v0-pest-spread-simulation",
-    liveUrl: "https://pest-control-prediction.vercel.app/",
-    image: "/projects/pest-simulation.jpg",
-    badge: "Computational Simulation"
+    techStack: ["React", "Node.js", "Express", "MongoDB", "Socket.io", "LLM API"],
+    githubUrl: "https://github.com/Renusridarla/IntervueLive",
+    liveUrl: "https://intervuelive.vercel.app/",
+    image: "/projects/intervuelive.jpg",
+    badge: "AI Interviewer"
   }
 ];
 
-export const INTERNSHIP = {
-  role: "Web Development Intern",
-  company: "Vault of Codes",
-  period: "June – July 2025",
-  responsibilities: [
-    "Developed responsive web projects using HTML, CSS, JavaScript and Local Storage.",
-    "Built interactive web applications to strengthen front-end development skills.",
-    "Implemented client-side data storage using Local Storage.",
-    "Designed responsive and user-friendly interfaces with cross-device compatibility."
-  ]
-};
+export const EXPERIENCES: ExperienceItem[] = [
+  {
+    role: "AI & Machine Learning Intern",
+    company: "Council for Skills and Competencies (CSC India)",
+    period: "May 2026 – Jul 2026",
+    responsibilities: [
+      "Built and trained machine learning models using Python on datasets of 5,000+ records, focusing on data cleaning and extracting 15+ key features.",
+      "Analyzed structured datasets to identify patterns and improve model accuracy by 12%."
+    ]
+  },
+  {
+    role: "Web Development Intern",
+    company: "Vault of Codes",
+    period: "June 2025 – July 2025",
+    responsibilities: [
+      "Developed 5+ responsive web pages and components using HTML, CSS, JavaScript, and 3 REST API integrations.",
+      "Implemented DOM manipulation and responsive design to improve user experience across desktop and mobile viewports."
+    ]
+  }
+];
 
 export const ACHIEVEMENTS = {
   stats: [
-    { value: 300, suffix: "+", label: "LeetCode Problems Solved", iconName: "Code2" },
-    { value: 2, suffix: "-Star", label: "CodeChef Rating", iconName: "Award" },
-    { value: 120, suffix: "+", label: "Google Cloud Skill Boost Arcade Badges", iconName: "ShieldCheck" }
-  ],
-  hackathonsNote: "Participated in multiple internal college-level hackathons and coding events."
+    { value: 350, suffix: "+", label: "LeetCode DSA Problems Solved", iconName: "Code2" },
+    { value: 100, suffix: "+", label: "CodeChef Coding Contests", iconName: "Award" },
+    { value: 17076, suffix: "", label: "TCS CodeVita Global Rank (Round 2 Qualifier)", iconName: "Trophy" }
+  ] as StatItem[],
+  highlights: [
+    {
+      title: "TCS CodeVita Round 2 Qualifier",
+      detail: "Achieved Global Rank 17,076 in TCS CodeVita Round 1 and qualified for Round 2 among global competitive programmers."
+    },
+    {
+      title: "Infosys HackWithInfy Finalist",
+      detail: "Cleared the HackWithInfy coding rounds and advanced to the interview round."
+    },
+    {
+      title: "Competitive Programming Consistency",
+      detail: "Solved 350+ Data Structures and Algorithms problems on LeetCode and participated in 100+ CodeChef coding contests."
+    },
+    {
+      title: "Google Cloud Skill Badges",
+      detail: "Earned Google Cloud skill badges and completed hands-on cloud computing, AI, and deployment labs."
+    }
+  ]
 };
 
 export const CERTIFICATIONS: Certification[] = [
   {
-    title: "Python Essentials & Networking",
-    issuer: "Cisco Networking Academy",
-    date: "2024",
-    description: "Core Python programming, network security principles, and socket fundamentals."
+    title: "Social Networks (Elite + Silver, 81%) & Deep Learning (IIT Ropar)",
+    issuer: "NPTEL",
+    description: "Certified coursework in Social Network Analysis (Elite + Silver, 81%) and Deep Learning from IIT Ropar."
   },
   {
-    title: "Web Full Stack Developer & AI-ML Fundamentals",
+    title: "Artificial Intelligence",
     issuer: "Eduskills",
-    date: "2024",
-    description: "Full-stack web application development architecture and artificial intelligence foundational concepts."
+    description: "Foundational and applied artificial intelligence concepts, workflows, and model evaluation."
+  },
+  {
+    title: "Prompt Engineering",
+    issuer: "Free Academy.ai",
+    description: "Structured prompt design, LLM workflow engineering, and deterministic output strategies."
+  },
+  {
+    title: "Python Essentials 1 & 2, HTML & CSS Essentials, CCNA (Computer Networks)",
+    issuer: "Cisco",
+    description: "Core Python programming, semantic HTML/CSS web styling, and enterprise computer networking fundamentals."
   }
 ];
 
@@ -206,7 +265,7 @@ export const CODING_PROFILES: CodingProfile[] = [
     username: "Renusri_26",
     url: "https://leetcode.com/u/Renusri_26/",
     iconName: "Terminal",
-    highlight: "300+ Problems Solved",
+    highlight: "350+ DSA Problems Solved",
     color: "from-amber-500 to-purple-600"
   },
   {
@@ -214,7 +273,7 @@ export const CODING_PROFILES: CodingProfile[] = [
     username: "renu 2318",
     url: "https://www.codechef.com/users/renu2318",
     iconName: "Zap",
-    highlight: "2-Star Rating Competitive Coder",
+    highlight: "100+ Coding Contests Participated",
     color: "from-purple-500 to-pink-600"
   }
 ];

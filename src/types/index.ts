@@ -2,13 +2,29 @@ export interface Project {
   id: string;
   title: string;
   subtitle: string;
+  date: string;
   description: string;
-  features: string[];
+  highlights: string[];
   techStack: string[];
   githubUrl: string;
   liveUrl: string;
   image: string;
   badge?: string;
+}
+
+export interface ExperienceItem {
+  role: string;
+  company: string;
+  period: string;
+  responsibilities: string[];
+}
+
+export interface EducationItem {
+  degree: string;
+  institution: string;
+  timeline: string;
+  scoreLabel: string;
+  scoreValue: string;
 }
 
 export interface SkillCategory {

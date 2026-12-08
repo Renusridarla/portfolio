@@ -88,28 +88,28 @@ export const Hero: React.FC = () => {
               <div className="w-2.5 h-2.5 rounded-full bg-red-500/80" />
               <div className="w-2.5 h-2.5 rounded-full bg-yellow-500/80" />
               <div className="w-2.5 h-2.5 rounded-full bg-green-500/80" />
-              <span className="ml-2 text-slate-400 text-[11px]">developer.ts</span>
+              <span className="ml-2 text-slate-400 text-[11px]">profile.ts</span>
             </div>
             <Terminal className="w-3.5 h-3.5 text-purple-400" />
           </div>
           <div className="pt-3 font-mono text-xs sm:text-sm space-y-1 text-slate-300">
             <p>
-              <span className="text-purple-400">const</span> developer = &#123;
+              <span className="text-purple-400">const</span> engineer = &#123;
             </p>
             <p className="pl-4">
               name: <span className="text-emerald-300">"{PERSONAL_INFO.name}"</span>,
             </p>
             <p className="pl-4">
-              role: <span className="text-emerald-300">"Software Engineer"</span>,
+              focus: <span className="text-emerald-300">"Data Analytics, SQL & Full-Stack"</span>,
             </p>
             <p className="pl-4">
-              education: <span className="text-purple-300">"B.Tech CSE @ VIIT"</span>,
+              education: <span className="text-purple-300">"B.Tech CSE @ VIIT (2023–2027)"</span>,
             </p>
             <p className="pl-4">
-              cgpa: <span className="text-amber-300">{PERSONAL_INFO.cgpa}</span>,
+              cgpa: <span className="text-amber-300">"{PERSONAL_INFO.cgpa}"</span>,
             </p>
             <p className="pl-4">
-              location: <span className="text-emerald-300">"Visakhapatnam, India"</span>
+              location: <span className="text-emerald-300">"{PERSONAL_INFO.location}"</span>
             </p>
             <p>&#125;;</p>
           </div>

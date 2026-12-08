@@ -1,6 +1,6 @@
 import React, { useEffect, useState, useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
-import { Code2, Award, ShieldCheck, Trophy, Sparkles, Terminal } from 'lucide-react';
+import { Code2, Award, ShieldCheck, Trophy, Sparkles, CheckCircle2 } from 'lucide-react';
 import { ACHIEVEMENTS } from '../data/portfolioData';
 
 interface CounterProps {
@@ -9,7 +9,7 @@ interface CounterProps {
   duration?: number;
 }
 
-const AnimatedCounter: React.FC<CounterProps> = ({ end, suffix, duration = 2 }) => {
+const AnimatedCounter: React.FC<CounterProps> = ({ end, suffix, duration = 1.6 }) => {
   const [count, setCount] = useState(0);
   const ref = useRef<HTMLSpanElement>(null);
   const isInView = useInView(ref, { once: true });
@@ -17,24 +17,27 @@ const AnimatedCounter: React.FC<CounterProps> = ({ end, suffix, duration = 2 }) 
   useEffect(() => {
     if (!isInView) return;
 
-    let start = 0;
-    const stepTime = Math.abs(Math.floor((duration * 1000) / end));
+    let frame = 0;
+    const totalFrames = 40;
+    const stepDelay = Math.max(Math.floor((duration * 1000) / totalFrames), 20);
     const timer = setInterval(() => {
-      start += Math.ceil(end / 40);
-      if (start >= end) {
+      frame += 1;
+      const progress = frame / totalFrames;
+      const current = Math.round(end * progress);
+      if (frame >= totalFrames) {
         setCount(end);
         clearInterval(timer);
       } else {
-        setCount(start);
+        setCount(current);
       }
-    }, Math.max(stepTime, 25));
+    }, stepDelay);
 
     return () => clearInterval(timer);
   }, [isInView, end, duration]);
 
   return (
     <span ref={ref} className="font-extrabold text-white tracking-tight">
-      {count}
+      {count.toLocaleString()}
       {suffix}
     </span>
   );
@@ -99,38 +102,36 @@ export const Achievements: React.FC = () => {
                 <AnimatedCounter end={stat.value} suffix={stat.suffix} />
               </div>
 
-              <p className="text-sm font-semibold text-purple-200/90 max-w-[200px]">
+              <p className="text-sm font-semibold text-purple-200/90 max-w-[240px]">
                 {stat.label}
               </p>
             </motion.div>
           ))}
         </div>
 
-        {/* Hackathon & Event Banner */}
-        <motion.div
-          initial={{ opacity: 0, scale: 0.98 }}
-          whileInView={{ opacity: 1, scale: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="glass-panel rounded-3xl p-6 sm:p-8 border border-purple-500/25 flex flex-col sm:flex-row items-center justify-between gap-6 relative overflow-hidden"
-        >
-          <div className="flex items-center gap-4">
-            <div className="w-12 h-12 rounded-2xl bg-purple-900/40 border border-purple-500/30 flex items-center justify-center text-purple-300 shrink-0">
-              <Trophy className="w-6 h-6 text-purple-400 animate-pulse" />
-            </div>
-            <div>
-              <h3 className="text-lg font-bold text-white">Hackathons & Coding Competitions</h3>
-              <p className="text-sm text-slate-300/90 mt-1">
-                "{ACHIEVEMENTS.hackathonsNote}"
-              </p>
-            </div>
-          </div>
-
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-purple-950/60 border border-purple-500/20 text-xs font-mono text-purple-300 shrink-0">
-            <Terminal className="w-4 h-4 text-purple-400" />
-            <span>Active Competitor</span>
-          </div>
-        </motion.div>
+        {/* Detailed Achievements Cards Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {ACHIEVEMENTS.highlights.map((item, idx) => (
+            <motion.div
+              key={item.title}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.4, delay: idx * 0.08 }}
+              className="glass-panel glass-panel-hover rounded-3xl p-6 border border-purple-500/25 flex items-start gap-4"
+            >
+              <div className="w-11 h-11 rounded-2xl bg-purple-900/40 border border-purple-500/30 flex items-center justify-center text-purple-300 shrink-0 mt-0.5">
+                <CheckCircle2 className="w-5 h-5 text-purple-400" />
+              </div>
+              <div className="space-y-1.5">
+                <h3 className="text-base font-bold text-white">{item.title}</h3>
+                <p className="text-xs sm:text-sm text-slate-300/90 leading-relaxed">
+                  {item.detail}
+                </p>
+              </div>
+            </motion.div>
+          ))}
+        </div>
       </div>
     </section>
   );
