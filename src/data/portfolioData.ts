@@ -170,6 +170,60 @@ export const PROJECTS: Project[] = [
     liveUrl: "https://intervuelive.vercel.app/",
     image: "/projects/intervuelive.jpg",
     badge: "AI Interviewer"
+  },
+  {
+    id: "career-fit-ai",
+    title: "CareerFit AI – Career Guidance Platform",
+    subtitle: "AI-Powered Skill Alignment & Career Recommendations",
+    date: "Sep 2026",
+    description:
+      "Developed an AI-powered career guidance platform that analyzes user skills, resume profile, and career goals to deliver personalized career recommendations and skill gap insights.",
+    highlights: [
+      "AI skill alignment & career match analytics",
+      "Automated skill gap analysis & personalized recommendations",
+      "Interactive full-stack dashboard for career planning"
+    ],
+    techStack: ["React.js", "Node.js", "Express.js", "AI/ML", "MongoDB"],
+    githubUrl: "https://github.com/Renusridarla/Career_fit_ai",
+    liveUrl: "https://career-fit-ai-chi.vercel.app/",
+    image: "/projects/career-fit-ai.jpg",
+    badge: "AI Platform"
+  },
+  {
+    id: "traverge",
+    title: "Traverge – Smart Travel Planning Platform",
+    subtitle: "Full-Stack Travel Planning & Budget Management",
+    date: "Sep 2026",
+    description:
+      "Developed a full-stack travel planning platform using the MERN stack with budget estimation, weather integration, and trip itinerary features.",
+    highlights: [
+      "Trip planning & structured travel itinerary organization",
+      "Smart budget estimation & expense tracking",
+      "Live Weather API integration with MongoDB persistence"
+    ],
+    techStack: ["HTML", "CSS", "JavaScript", "React", "Node.js", "Express.js", "MongoDB"],
+    githubUrl: "https://github.com/Renusridarla/traverge",
+    liveUrl: "https://traverge.vercel.app/",
+    image: "/projects/traverge.jpg",
+    badge: "Smart Travel App"
+  },
+  {
+    id: "pest-spread-prediction",
+    title: "Pest Spread Prediction",
+    subtitle: "Cellular Automata Agricultural Simulation",
+    date: "Sep 2026",
+    description:
+      "Developed a pest spread prediction application using Cellular Automata to simulate how pests spread across agricultural regions.",
+    highlights: [
+      "Cellular Automata simulation across agricultural grid regions",
+      "Time-based pest spread analysis & progression modeling",
+      "Interactive agricultural risk & density data visualization"
+    ],
+    techStack: ["Python", "Cellular Automata", "Data Visualization"],
+    githubUrl: "https://github.com/Renusridarla/pest-control-prediction",
+    liveUrl: "https://pest-control-prediction.vercel.app/",
+    image: "/projects/pest-simulation.jpg",
+    badge: "Simulation"
   }
 ];
 

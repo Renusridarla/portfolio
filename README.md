@@ -14,6 +14,9 @@ Personal portfolio website for **DARLA RENUSRI**, Final-Year B.Tech (CSE) studen
 - 🤖 **BriefReady**: [Live App](https://briefready-nu.vercel.app/) | [GitHub Repository](https://github.com/Renusridarla/BriefReady)
 - 💼 **Team Collaboration Board**: [Live App](https://team-collaboration-board-eight.vercel.app/) | [GitHub Repository](https://github.com/Renusridarla/team-collaboration-board)
 - 🎙️ **IntervueLive**: [Live App](https://intervuelive.vercel.app/) | [GitHub Repository](https://github.com/Renusridarla/IntervueLive)
+- 🎯 **CareerFit AI**: [Live App](https://career-fit-ai-chi.vercel.app/) | [GitHub Repository](https://github.com/Renusridarla/Career_fit_ai)
+- ✈️ **Traverge**: [Live App](https://traverge.vercel.app/) | [GitHub Repository](https://github.com/Renusridarla/traverge)
+- 🌾 **Pest Spread Prediction**: [Live App](https://pest-control-prediction.vercel.app/) | [GitHub Repository](https://github.com/Renusridarla/pest-control-prediction)
 
 ---
 
